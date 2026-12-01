@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T19:46:30+00:00",
-  "total": 19,
+  "generated_at": "2026-12-01T00:46:12+00:00",
+  "total": 17,
   "cohorts": [
     {
       "id": "5d0e1cc2-8989-4915-9230-a188a519cb16",
@@ -9,17 +9,6 @@
       "start": "09/12/2026",
       "end": "01/02/2027",
       "cid": "102140",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "f4d556de-fad1-416f-8b12-304776c4edb7",
-      "title": "Fundamentos del Diseño Gráfico",
-      "schedule": "Mié — 20:30 ART",
-      "start": "09/12/2026",
-      "end": "04/02/2027",
-      "cid": "92110",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
@@ -130,17 +119,6 @@
       "start": "12/01/2027",
       "end": "10/03/2027",
       "cid": "99755",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "f827347a-612f-4cd7-a880-f7fdcadd652b",
-      "title": "Growth Marketing",
-      "schedule": "Mié — 20:30 ART",
-      "start": "13/01/2027",
-      "end": "18/03/2027",
-      "cid": "98515",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
