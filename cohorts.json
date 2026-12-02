@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-01T00:46:12+00:00",
-  "total": 17,
+  "generated_at": "2026-12-02T09:54:13+00:00",
+  "total": 16,
   "cohorts": [
-    {
-      "id": "5d0e1cc2-8989-4915-9230-a188a519cb16",
-      "title": "AI Engineering",
-      "schedule": "Mié — 20:30 ART",
-      "start": "09/12/2026",
-      "end": "01/02/2027",
-      "cid": "102140",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
     {
       "id": "34b4fae6-1333-485f-9274-42f4677b722a",
       "title": "Liderazgo y gestión de equipos",
