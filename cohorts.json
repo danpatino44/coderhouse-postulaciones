@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:54:13+00:00",
+  "generated_at": "2026-12-03T14:16:01+00:00",
   "total": 16,
   "cohorts": [
     {
@@ -20,17 +20,6 @@
       "start": "14/12/2026",
       "end": "02/03/2027",
       "cid": "91745",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "9eff2bc0-4680-4c99-a468-f1700ad84692",
-      "title": "Administración de empresas",
-      "schedule": "Lun — 20:30 ART",
-      "start": "14/12/2026",
-      "end": "12/01/2027",
-      "cid": "90760",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
@@ -146,17 +135,6 @@
       "active": true
     },
     {
-      "id": "7613e20f-694f-4026-9bce-3f59f8b1ca3c",
-      "title": "Prototipado con Figma",
-      "schedule": "Jue — 19:00 ART",
-      "start": "21/01/2027",
-      "end": "19/03/2027",
-      "cid": "100465",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
       "id": "695d531c-f851-4d8e-b012-91e59a1a7067",
       "title": "Data Science III: NLP & Deep Learning aplicado a Ciencia de Datos",
       "schedule": "Lun — 20:30 ART",
@@ -174,6 +152,28 @@
       "start": "26/01/2027",
       "end": "16/03/2027",
       "cid": "107180",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "72a4f891-6c41-46a4-ac9d-4c7430cc75dc",
+      "title": "Diseño de Producto, Mobile y Estrategia (diplomatura)",
+      "schedule": "Lun y Mié — 07:30 ART",
+      "start": "01/02/2027",
+      "end": "17/03/2027",
+      "cid": "102820",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "200293af-8561-48ad-bd7a-7f63947c1cab",
+      "title": "Analytics Avanzado y Ciencia de Datos para Marketers (diplomatura)",
+      "schedule": "Lun y Mié — 07:30 ART",
+      "start": "01/02/2027",
+      "end": "17/03/2027",
+      "cid": "102730",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
