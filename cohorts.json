@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:16:01+00:00",
+  "generated_at": "2026-12-04T20:10:03+00:00",
   "total": 16,
   "cohorts": [
     {
@@ -9,17 +9,6 @@
       "start": "14/12/2026",
       "end": "26/01/2027",
       "cid": "92605",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "3d9775bd-3593-463b-bd4e-a6de303dd089",
-      "title": "Diseño UX/UI Avanzado",
-      "schedule": "Lun — 20:30 ART",
-      "start": "14/12/2026",
-      "end": "02/03/2027",
-      "cid": "91745",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
@@ -157,12 +146,12 @@
       "active": true
     },
     {
-      "id": "72a4f891-6c41-46a4-ac9d-4c7430cc75dc",
-      "title": "Diseño de Producto, Mobile y Estrategia (diplomatura)",
-      "schedule": "Lun y Mié — 07:30 ART",
+      "id": "01dd2f54-e761-49e7-93fd-cf37248b02fe",
+      "title": "Analytics Avanzado y Ciencia de Datos para Marketers (diplomatura)",
+      "schedule": "Lun y Mié — 18:30 ART",
       "start": "01/02/2027",
       "end": "17/03/2027",
-      "cid": "102820",
+      "cid": "102775",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
@@ -174,6 +163,17 @@
       "start": "01/02/2027",
       "end": "17/03/2027",
       "cid": "102730",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "bb20f933-9a5c-461c-804a-e94f4464799f",
+      "title": "Growth Marketing y Agentes de IA (diplomatura)",
+      "schedule": "Mar y Jue — 07:30 ART",
+      "start": "02/02/2027",
+      "end": "18/03/2027",
+      "cid": "102735",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
