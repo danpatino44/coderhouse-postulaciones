@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-04T20:10:03+00:00",
-  "total": 16,
+  "generated_at": "2026-12-05T19:44:07+00:00",
+  "total": 17,
   "cohorts": [
-    {
-      "id": "34b4fae6-1333-485f-9274-42f4677b722a",
-      "title": "Liderazgo y gestión de equipos",
-      "schedule": "Lun — 20:30 ART",
-      "start": "14/12/2026",
-      "end": "26/01/2027",
-      "cid": "92605",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
     {
       "id": "fffedc11-2a13-4629-913f-0496052c4d8d",
       "title": "E-commerce",
@@ -163,6 +152,28 @@
       "start": "01/02/2027",
       "end": "17/03/2027",
       "cid": "102730",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "d50d8ea2-ebf7-4816-9289-0c4de9509343",
+      "title": "Programación Backend II: Diseño y Arquitectura Backend",
+      "schedule": "Mar — 19:00 ART",
+      "start": "02/02/2027",
+      "end": "30/03/2027",
+      "cid": "107045",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "2000e36f-6d4c-413b-86fe-808460318229",
+      "title": "Growth Marketing y Agentes de IA (diplomatura)",
+      "schedule": "Mar y Jue — 18:30 ART",
+      "start": "02/02/2027",
+      "end": "18/03/2027",
+      "cid": "102780",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
