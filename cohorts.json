@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-08T01:02:10+00:00",
-  "total": 20,
+  "generated_at": "2026-12-08T22:53:38+00:00",
+  "total": 18,
   "cohorts": [
-    {
-      "id": "fffedc11-2a13-4629-913f-0496052c4d8d",
-      "title": "E-commerce",
-      "schedule": "Mar — 19:00 ART",
-      "start": "15/12/2026",
-      "end": "24/02/2027",
-      "cid": "91795",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
     {
       "id": "3747b1b5-f22d-47a0-bf57-63d29a5391c2",
       "title": "Marketing digital",
@@ -31,17 +20,6 @@
       "start": "05/01/2027",
       "end": "16/02/2027",
       "cid": "106915",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "6ee8c7b7-9261-4e08-b644-ef308e7b01a8",
-      "title": "Data Science III: NLP & Deep Learning aplicado a Ciencia de Datos",
-      "schedule": "Mar — 19:00 ART",
-      "start": "05/01/2027",
-      "end": "26/01/2027",
-      "cid": "106790",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
