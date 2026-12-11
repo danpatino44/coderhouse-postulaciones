@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T02:03:50+00:00",
-  "total": 18,
+  "generated_at": "2026-12-11T05:03:57+00:00",
+  "total": 21,
   "cohorts": [
     {
       "id": "3747b1b5-f22d-47a0-bf57-63d29a5391c2",
@@ -196,6 +196,39 @@
       "start": "05/02/2027",
       "end": "19/02/2027",
       "cid": "102740",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "5e029c4b-1c7e-4d48-939b-f023fe980344",
+      "title": "Deep Learning y MLOps (diplomatura)",
+      "schedule": "Lun y Mié — 18:30 ART",
+      "start": "08/02/2027",
+      "end": "21/04/2027",
+      "cid": "102450",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "64e58367-6dd5-4e67-8fdd-7e29a503c45d",
+      "title": "Deep Learning y MLOps (diplomatura)",
+      "schedule": "Lun y Mié — 07:30 ART",
+      "start": "08/02/2027",
+      "end": "21/04/2027",
+      "cid": "102405",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "c9150d09-415e-4ba1-a1f7-b64498bf2a91",
+      "title": "Diseño UX/UI Avanzado",
+      "schedule": "Lun — 20:30 ART",
+      "start": "08/02/2027",
+      "end": "10/04/2027",
+      "cid": "99310",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
