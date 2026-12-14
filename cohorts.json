@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T03:39:56+00:00",
-  "total": 22,
+  "generated_at": "2026-12-14T03:00:25+00:00",
+  "total": 24,
   "cohorts": [
     {
       "id": "3747b1b5-f22d-47a0-bf57-63d29a5391c2",
@@ -240,6 +240,28 @@
       "start": "10/02/2027",
       "end": "21/04/2027",
       "cid": "102405",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "4afa327f-1837-40b1-a5f5-bf169a666198",
+      "title": "Big Data y Ecosistema de IA Generativa (diplomatura)",
+      "schedule": "Mar y Jue — 18:30 ART",
+      "start": "11/02/2027",
+      "end": "20/04/2027",
+      "cid": "102455",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "2c358b79-680f-4315-bd53-6295b207c8c3",
+      "title": "Big Data y Ecosistema de IA Generativa (diplomatura)",
+      "schedule": "Mar y Jue — 07:30 ART",
+      "start": "11/02/2027",
+      "end": "20/04/2027",
+      "cid": "102410",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
