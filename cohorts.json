@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:39:27+00:00",
+  "generated_at": "2026-12-17T17:29:19+00:00",
   "total": 21,
   "cohorts": [
     {
@@ -40,7 +40,7 @@
       "title": "Business Analytics",
       "schedule": "Mar — 19:00 ART",
       "start": "12/01/2027",
-      "end": "02/03/2027",
+      "end": "09/03/2027",
       "cid": "103850",
       "modality": "ONLINE",
       "country": "AR",
@@ -95,7 +95,7 @@
       "title": "Data Science III: NLP & Deep Learning aplicado a Ciencia de Datos",
       "schedule": "Lun — 20:30 ART",
       "start": "25/01/2027",
-      "end": "01/03/2027",
+      "end": "22/02/2027",
       "cid": "106795",
       "modality": "ONLINE",
       "country": "AR",
