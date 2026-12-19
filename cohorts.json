@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T17:12:26+00:00",
-  "total": 21,
+  "generated_at": "2026-12-19T16:21:07+00:00",
+  "total": 22,
   "cohorts": [
     {
       "id": "3747b1b5-f22d-47a0-bf57-63d29a5391c2",
@@ -229,6 +229,17 @@
       "start": "11/02/2027",
       "end": "20/04/2027",
       "cid": "102410",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "bb17fd42-b98a-44ef-b2cc-719b1e1bee86",
+      "title": "React (diplomatura 2026)",
+      "schedule": "Lun y Mié — 07:30 ART",
+      "start": "17/02/2027",
+      "end": "14/04/2027",
+      "cid": "102920",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
