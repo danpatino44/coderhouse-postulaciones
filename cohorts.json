@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-21T20:39:29+00:00",
+  "generated_at": "2026-12-22T18:35:36+00:00",
   "total": 24,
   "cohorts": [
+    {
+      "id": "bbb57d39-1c44-4f81-9837-9869e5b4b2b5",
+      "title": "Movilis Rent a Car | Claude de cero a héroe",
+      "schedule": "Lun, Mié y Vie — 19:00 ART",
+      "start": "04/01/2027",
+      "end": "15/01/2027",
+      "cid": "108100",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
     {
       "id": "dff4e6c0-925e-46f0-9681-5a4577a64b3b",
       "title": "Data Analytics",
@@ -26,22 +37,11 @@
     },
     {
       "id": "f9308e50-27bd-49b8-a2fd-2627fa42e619",
-      "title": "Finanzas e inversiones desde cero",
+      "title": "Finanzas e inversiones desde cero con IA",
       "schedule": "Mar — 19:00 ART",
       "start": "05/01/2027",
       "end": "16/02/2027",
       "cid": "106915",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "1cb1d89d-cb01-4dfb-a206-2012af117456",
-      "title": "Latventure | Claude de cero a héroe",
-      "schedule": "Mié — 10:00 ART",
-      "start": "06/01/2027",
-      "end": "24/02/2027",
-      "cid": "108080",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
