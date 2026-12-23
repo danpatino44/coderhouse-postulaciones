@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-22T18:35:36+00:00",
-  "total": 24,
+  "generated_at": "2026-12-23T18:29:54+00:00",
+  "total": 21,
   "cohorts": [
-    {
-      "id": "bbb57d39-1c44-4f81-9837-9869e5b4b2b5",
-      "title": "Movilis Rent a Car | Claude de cero a héroe",
-      "schedule": "Lun, Mié y Vie — 19:00 ART",
-      "start": "04/01/2027",
-      "end": "15/01/2027",
-      "cid": "108100",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "dff4e6c0-925e-46f0-9681-5a4577a64b3b",
-      "title": "Data Analytics",
-      "schedule": "Lun — 20:30 ART",
-      "start": "04/01/2027",
-      "end": "15/03/2027",
-      "cid": "108090",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
     {
       "id": "3747b1b5-f22d-47a0-bf57-63d29a5391c2",
       "title": "Marketing digital",
@@ -42,17 +20,6 @@
       "start": "05/01/2027",
       "end": "16/02/2027",
       "cid": "106915",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "18ef3527-ddbe-4d8e-bd16-bd9c1a196d38",
-      "title": "Business Analytics",
-      "schedule": "Mar — 19:00 ART",
-      "start": "12/01/2027",
-      "end": "09/03/2027",
-      "cid": "103850",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
