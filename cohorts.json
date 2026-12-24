@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T18:29:54+00:00",
-  "total": 21,
+  "generated_at": "2026-12-24T18:08:42+00:00",
+  "total": 22,
   "cohorts": [
     {
       "id": "3747b1b5-f22d-47a0-bf57-63d29a5391c2",
@@ -31,6 +31,17 @@
       "start": "12/01/2027",
       "end": "10/03/2027",
       "cid": "99755",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "f3563cab-0158-4401-b311-aef4af00de68",
+      "title": "Data Analytics",
+      "schedule": "Jue — 19:00 ART",
+      "start": "14/01/2027",
+      "end": "19/03/2027",
+      "cid": "108110",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
