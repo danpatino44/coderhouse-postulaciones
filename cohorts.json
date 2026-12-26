@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T18:10:20+00:00",
-  "total": 22,
+  "generated_at": "2026-12-26T17:12:04+00:00",
+  "total": 23,
   "cohorts": [
     {
       "id": "3747b1b5-f22d-47a0-bf57-63d29a5391c2",
@@ -31,17 +31,6 @@
       "start": "12/01/2027",
       "end": "10/03/2027",
       "cid": "99755",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "f3563cab-0158-4401-b311-aef4af00de68",
-      "title": "Data Analytics",
-      "schedule": "Jue — 19:00 ART",
-      "start": "14/01/2027",
-      "end": "19/03/2027",
-      "cid": "108110",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
@@ -240,6 +229,28 @@
       "start": "17/02/2027",
       "end": "14/04/2027",
       "cid": "102920",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "ae0d0986-6cea-4765-986c-f9fe0f939fb5",
+      "title": "QA Automation",
+      "schedule": "Mar — 19:00 ART",
+      "start": "23/02/2027",
+      "end": "30/03/2027",
+      "cid": "106445",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "c2f2a5b2-691b-4d6b-a02e-4d0631b7299a",
+      "title": "Diseño UX/UI Avanzado con IA",
+      "schedule": "Mar — 19:00 ART",
+      "start": "23/02/2027",
+      "end": "04/05/2027",
+      "cid": "99315",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
