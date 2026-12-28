@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-27T17:40:26+00:00",
-  "total": 23,
+  "generated_at": "2026-12-28T21:52:09+00:00",
+  "total": 22,
   "cohorts": [
-    {
-      "id": "3747b1b5-f22d-47a0-bf57-63d29a5391c2",
-      "title": "Marketing digital",
-      "schedule": "Lun — 20:30 ART",
-      "start": "04/01/2027",
-      "end": "08/03/2027",
-      "cid": "101900",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
     {
       "id": "f9308e50-27bd-49b8-a2fd-2627fa42e619",
       "title": "Finanzas e inversiones desde cero con IA",
