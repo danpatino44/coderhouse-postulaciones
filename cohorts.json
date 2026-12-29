@@ -1,29 +1,7 @@
 {
-  "generated_at": "2026-12-28T21:52:09+00:00",
-  "total": 22,
+  "generated_at": "2026-12-29T19:28:47+00:00",
+  "total": 20,
   "cohorts": [
-    {
-      "id": "f9308e50-27bd-49b8-a2fd-2627fa42e619",
-      "title": "Finanzas e inversiones desde cero con IA",
-      "schedule": "Mar — 19:00 ART",
-      "start": "05/01/2027",
-      "end": "16/02/2027",
-      "cid": "106915",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
-    {
-      "id": "e8f8e7e0-f457-4968-955a-6bcec5f9cc7a",
-      "title": "E-commerce",
-      "schedule": "Mar — 19:00 ART",
-      "start": "12/01/2027",
-      "end": "10/03/2027",
-      "cid": "99755",
-      "modality": "ONLINE",
-      "country": "AR",
-      "active": true
-    },
     {
       "id": "e7730386-1f49-43a8-8746-32f045cb85da",
       "title": "QA Automation",
