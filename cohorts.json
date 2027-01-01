@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T19:20:02+00:00",
-  "total": 19,
+  "generated_at": "2027-01-01T19:17:46+00:00",
+  "total": 22,
   "cohorts": [
     {
       "id": "7720c387-c981-4d05-872d-3dce045e6b14",
@@ -207,6 +207,39 @@
       "start": "23/02/2027",
       "end": "04/05/2027",
       "cid": "99315",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "d547e00a-10ab-42ef-a889-30341c8eb848",
+      "title": "Excel",
+      "schedule": "Lun — 20:30 ART",
+      "start": "01/03/2027",
+      "end": "03/05/2027",
+      "cid": "104045",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "1014bda8-a95b-42b5-8fc6-4c0c66f0d7d7",
+      "title": "Diseño UX/UI con IA",
+      "schedule": "Lun — 20:30 ART",
+      "start": "01/03/2027",
+      "end": "25/05/2027",
+      "cid": "100835",
+      "modality": "ONLINE",
+      "country": "AR",
+      "active": true
+    },
+    {
+      "id": "3e95bad0-7ee2-41ff-acd1-aa7d37b5cd33",
+      "title": "UX Research",
+      "schedule": "Lun — 20:30 ART",
+      "start": "01/03/2027",
+      "end": "20/04/2027",
+      "cid": "99515",
       "modality": "ONLINE",
       "country": "AR",
       "active": true
